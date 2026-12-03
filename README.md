@@ -31,3 +31,7 @@ To run it:
 python -m uvicorn src.api:app --reload
 
 Then open http://127.0.0.1:8000/machine/1 in the browser. Change 1 to any machine number from 1 to 100
+
+Run the whole pipeline with one command:
+
+python src/run_pipeline.py
