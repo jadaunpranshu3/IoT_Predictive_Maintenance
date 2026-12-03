@@ -22,3 +22,12 @@ Download the dataset from Kaggle into `data/raw`, then run `bronze.py`, `silver.
 The data folder is not on GitHub because the files are big.
 
 Tools: Python, Pandas, Parquet
+## API
+
+I made a small API using FastAPI. It reads the gold data and returns the last few days of sensor values for one machine.
+
+To run it:
+
+python -m uvicorn src.api:app --reload
+
+Then open http://127.0.0.1:8000/machine/1 in the browser. Change 1 to any machine number from 1 to 100
